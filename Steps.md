@@ -61,7 +61,21 @@
 
 ### Tables
 
+| Step                      | Interface                                  |
+| -------------             |:------------------------------------------:|
+| I fill _"CONTENT"_ within column _"COLUMN"_<br>**Example**: I fill "MZ190-SUPZZZ" within column "COST CENTER" | |
+| I fill "CONTENT" within column "COLUMN " and open the window<br>**Example**: I fill “batch” within column “BATCH NUMBER” and open the window<br><br>We sometimes want to fill a field with a value that appears in several options (for example a batch name that doesn’t exist). As a result, UniField opens a new window to let us choose the right option. This step gives us the possibility to open this new window and select the right option. | |
+| I tick all the lines<br>**Example**: I tick all the lines | |
+| I validate the line<br>**Example**: I validate the line | |
+| I click "TOOLTIP" on line:<br><br>**Example**: I click “Source Line” on line:<br><br>**:information_source:** : If you want to select a line, you can use “checkbox” in the tooltip field. You may select several lines at the same time.<br>**:information_source:** : If you want to select a line, you can use “option” in the tooltip field. | |
+| I click _"TOOLTIP"_ on line and open the window:<br><br>**:information_source:** : Same step as before except that a window is open after clicking on the tooltip. | |
+
 ### Save values
+
+| Step                      | Interface                                  |
+| -------------             |:------------------------------------------:|
+| I store _"FIELD"_ in _"VARIABLE"_<br>**Example**: I store “Order Reference” in "ORDER_REFERENCE"<br><br><br><br>The value contained in this field can be used later in the scenario using this syntax: {{ORDER_REFERENCE}} in any text field. Here is an example to open this PO:<br>I click "Edit" on line:| |
+| I store column _"COLUMN"_ in _"VARIABLE"_ for line:<br>**Example**: I store column “ORDER TYPE” in “ORDER_TYPE” for line:<br><br>The value contained in this field can be used later in the scenario using this syntax: {{ORDER_TYPE}} in any text field. The value contained in this variable is “Regular”. | |
 
 ### Debug
 
