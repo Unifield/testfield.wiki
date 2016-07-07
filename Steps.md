@@ -5,7 +5,7 @@
 | I log on the homepage<br><br>**Example**: I go on the homepage | <img src="media/image1.png" width="500" > |
 | I log into _"INSTANCE_NAME"_ as _"USERNAME"_ with password _"PASSWORD"_<br><br>**Example**: I log into "HQ1" as "supply-manager" with password "1234" | <img src="media/image2.png" width="500" > |
 | I log into _"INSTANCE_NAME"_<br><br>**Example**: I log into _"HQ1"_ | <img src="media/image3.png" width="500" > |
-| I log out<br><br>**Example**: I log out | <img src="media/image4.png" width="500" > |
+| I log out<br>**Example**: I log out | <img src="media/image4.png" width="500" > |
 
 ### Synchronization
 
