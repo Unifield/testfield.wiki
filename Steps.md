@@ -29,9 +29,25 @@
 | -------------             |:------------------------------------------:|
 | I fill _"FIELD NAME"_ with _"VALUE"_<br>**Example**: I fill “Code” with _“MY_CODE”_<br><br>**:warning:** :  If you want to set a value in a select box you have to use the exact name as used in the interface.<br>**:warning:** : If you want to change the value of a checkbox you have to choose between “yes” and “no”. | <img src="media/image11.png" width="500" > |
 | I fill _"FIELD NAME"_ with _"VALUE"_ and open the window<br>**Example**: I fill "Supplier" with _"HQ1C1"_ and open the window<br><br>We sometimes want to fill a field with a value that appears in several options (for example: if we want to type 'HQ1' that could be translated to 'HQ1', 'HQ1C1' or 'HQ1C1P1'). As a result, UniField opens a new window to let us choose the right option. This step gives us the possibility to open this new window and select the right option) |  <img src="media/image35.png" width="500" > <img src="media/image36.png" width="500" >  |
-| I fill "FIELD NAME" with table: <br><img src="media/image37.png" width="250"><br>**Example**:<br> I fill "File to import:" with table:<br><img src="media/image34.png" width="250"><br> **:warning:** : The first line has to be filled with letters in the right order (from left to right, from ‘A’ to ...).<br> **:warning:** : The dates have to use this format YYYY-MM-DD (for example: 2016-05-01).<br> **:warning:** : We don’t handle boolean values yet. This feature will come a bit later. | <img src="media/image12.png" width="500" > |
+| I fill "FIELD NAME" with table: <br><img src="media/image37.png" width="250"><br>**Example**:<br> I fill "File to import:" with table:<br><img src="media/image37.png" width="250"><br> **:warning:** : The first line has to be filled with letters in the right order (from left to right, from ‘A’ to ...).<br> **:warning:** : The dates have to use this format YYYY-MM-DD (for example: 2016-05-01).<br> **:warning:** : We don’t handle boolean values yet. This feature will come a bit later. | <img src="media/image12.png" width="500" > |
 
 ### Click
+
+| Step                      | Interface                                  |
+| -------------             |:------------------------------------------:|
+| I click on _"BUTTON"_<br>**Example**:<br>I click on "New" |  |
+| I click on _"BUTTON"_ and open the window<br><br>**Example**:<br>I click on "New" and open the window<br><br>**:warning:** : You must use this step when a window opens after clicking on the menu (as show here). Otherwise, your next step will be blocked. |  |
+| I click on _"BUTTON"_ and close the window<br>**Example**: I click on "Save & Close" and close the window |  |
+| I click on _"BUTTON"_ until not available<br>**Example**: I click on "Update" until not available<br><br>This step is used when you have to wait on a process to complete. It’s the case in most of the import processes. | - |
+| I click on _"BUTTON"_ until _"CONTENT"_ in _"FIELD"_ | - |
+| ... if a window is open<br>The step described before that is run only if a window has been opened. Otherwise we just skip it. | - |
+| I click on _"BUTTON"_ and close the window if necessary | - |
+| I click "BUTTON" until I see:<br>**Example**: I click "Search" until I see:<br><br>When a process is asynchronous we have repeat an action until a new row appears in a table. You can do that with this step. It will wait until we reach the timeout set at runtime. | - |
+| I click _"BUTTON"_ until I don’t see:<br><br> | - |
+| I toggle on _"BUTTON"_<br>**Example**: I toggle on "STOCKABLE" | - |
+| I toggle off _"BUTTON"_<br>**Example**: I toggle off "STOCKABLE" | - |
+| I close the window | - |
+
 
 ### Checks
 
