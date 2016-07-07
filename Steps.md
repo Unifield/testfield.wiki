@@ -47,15 +47,30 @@
 | I toggle on _"BUTTON"_<br>**Example**: I toggle on "STOCKABLE" | - |
 | I toggle off _"BUTTON"_<br>**Example**: I toggle off "STOCKABLE" | - |
 | I close the window | - |
-
+| I click _"BUTTON"_ in the side panel<br>**Example**: I click "Auto POs creation" in the side panel<br><br>**:warning:** : You don’t have to open the side panel before clicking. We will open it automatically. | - |
+| I click _"BUTTON"_ in the side panel and open the window<br>**Example**: I click "Source lines" in the side panel and open the window<br><br>**:warning:** : You don’t have to open the side panel before clicking. We will open it automatically.<br>**:warning:** : You must use this step when a window opens after clicking on the side menu (as show here). Otherwise, your next step will be blocked. | - |
 
 ### Checks
+
+| Step                      | Interface                                  |
+| -------------             |:------------------------------------------:|
+| I should see _"CONTENT"_ in _"FIELD"_<br>**Example**: I should see "MSF OCG_HQ" in "Warehouse"<br><br>**:information_source:** : If you don’t want to type the whole text (or you don’t know it), you can use a wild card character: “*”.<br>**Example**: I should see "*OCG*" in “Warehouse” | - |
+| I should see a text status with _"TEXT"_<br>**Example**: I should see a text status with "Purchase order '*' is validated."<br><br>**:information_source:** : If you don't want to type the whole text (or you don’t know it), you can use a wild card character: "*". | - |
+| I should see in the main table the following data:<br><br>**Example**: I should see in the main table the following data: | - |
+| I should see a popup with "TEXT"<br>**Example**: I should see a popup with "Analytic allocation is mandatory for this line: *".<br><br>**:warning:** : If you don’t want to type the whole text, you can use a wild card character: "*". | - |
 
 ### Tables
 
 ### Save values
 
 ### Debug
+
+| Step                      | Interface                                  |
+| -------------             |:------------------------------------------:|
+| I sleep<br><br>You can use this step to wait for a long period of time. <br>**:information_source:** : It’s useful if you want to check the current state of the interface.|-|
+| I wait<br><br>Wait on the user for key press. |-|
+| I wait _"XXX"_ seconds<br>**Example**: I wait "10" seconds<br><br>Wait on the user for key press. |-|
+
 
 <!--
 
