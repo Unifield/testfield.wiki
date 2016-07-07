@@ -19,6 +19,7 @@
 | -------------             |:------------------------------------------:|
 | I open tab menu _"TAB MENU NAME"_<br><br>**Example**: I open tab menu _"PURCHASES"_ | <img src="media/image5.png" width="500" > |
 | I open accordion menu _"ACCORDION NAME"_<br><br>**Example**: I open accordion menu _"Claim"_<br><br><br>**:warning:** : Don’t try to open an accordion that is already open | <img src="media/image6.png" width="500" > |
+| I open tab _"TAB NAME"_<br><br>**Example**: I open tab _"Nomenclature"_ | <img src="media/image7.png" width="500" > |
 | I click on menu _"MENU NAME"_ and open the window. <br>**Example**: I click on menu _"Purchase Order Follow-Up"_ and open the window<br>**:warning:** : You must use this step when a window opens after clicking on the menu (as show here). Otherwise, your next step will be blocked.<br><br>If you need to open submenus, separate the menu’s names by a "\|"<br>**Example**: I click on menu _"Theoretical Kit\|Theoretical Kit Item"_ and open the window | <img src="media/image8.png" width="500" > <img src="media/image9.png" width="500" > |
 | I click on menu _"MENU NAME"_<br><br>**Example**: I click on menu _"Financial Accounting\|Journals\|Journals"_<br><br>If you need to open submenus, separate the menu’s names by a "\|". | <img src="media/image10.png" width="500" > |
 
