@@ -1,3 +1,7 @@
+
+![My Unicorn](https://github.com/unicorn.png)
+
+
 ### First steps
 
 | Step                      | Interface                                  |
@@ -119,5 +123,4 @@
 | -                         | <img src="media/image33.png" width="500" > |
 -->
 
-![](media/image37.png)
 
