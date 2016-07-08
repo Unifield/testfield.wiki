@@ -75,8 +75,8 @@
 
 | Step                      | Interface                                  |
 | -------------             |:------------------------------------------:|
-| I store _"FIELD"_ in _"VARIABLE"_<br>**Example**: I store “Order Reference” in "ORDER_REFERENCE"<br><br><br><br>The value contained in this field can be used later in the scenario using this syntax: {{ORDER_REFERENCE}} in any text field. Here is an example to open this PO:<br>I click "Edit" on line:| |
-| I store column _"COLUMN"_ in _"VARIABLE"_ for line:<br>**Example**: I store column “ORDER TYPE” in “ORDER_TYPE” for line:<br><br>The value contained in this field can be used later in the scenario using this syntax: {{ORDER_TYPE}} in any text field. The value contained in this variable is “Regular”. | |
+| I store _"FIELD"_ in _"VARIABLE"_<br>**Example**: I store “Order Reference” in "ORDER_REFERENCE"<br><br><br><br>The value contained in this field can be used later in the scenario using this syntax: {{ORDER_REFERENCE}} in any text field. Here is an example to open this PO:<br>I click "Edit" on line:| ![image32](https://github.com/hectord/testfield/blob/master/media/image32.png) ![image33](https://github.com/hectord/testfield/blob/master/media/image33.png) |
+| I store column _"COLUMN"_ in _"VARIABLE"_ for line:<br>**Example**: I store column “ORDER TYPE” in “ORDER_TYPE” for line:<br><br>The value contained in this field can be used later in the scenario using this syntax: {{ORDER_TYPE}} in any text field. The value contained in this variable is “Regular”. | ![image33](https://github.com/hectord/testfield/blob/master/media/image33.png) |
 
 ### Debug
 
