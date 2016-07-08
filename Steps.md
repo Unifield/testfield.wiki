@@ -36,40 +36,40 @@
 
 | Step                      | Interface                                  |
 | -------------             |:------------------------------------------:|
-| I click on _"BUTTON"_<br>**Example**:<br>I click on "New" |  |
-| I click on _"BUTTON"_ and open the window<br><br>**Example**:<br>I click on "New" and open the window<br><br>**:warning:** : You must use this step when a window opens after clicking on the menu (as show here). Otherwise, your next step will be blocked. |  |
-| I click on _"BUTTON"_ and close the window<br>**Example**: I click on "Save & Close" and close the window |  |
+| I click on _"BUTTON"_<br>**Example**:I click on "New" | ![image13](https://github.com/hectord/testfield/blob/master/media/image13.png) |
+| I click on _"BUTTON"_ and open the window<br><br>**Example**: I click on "New" and open the window<br><br>**:warning:** : You must use this step when a window opens after clicking on the menu (as show here). Otherwise, your next step will be blocked. | ![image14](https://github.com/hectord/testfield/blob/master/media/image14.png) ![image15](https://github.com/hectord/testfield/blob/master/media/image15.png) |
+| I click on _"BUTTON"_ and close the window<br>**Example**: I click on "Save & Close" and close the window | ![image16](https://github.com/hectord/testfield/blob/master/media/image16.png) |
 | I click on _"BUTTON"_ until not available<br>**Example**: I click on "Update" until not available<br><br>This step is used when you have to wait on a process to complete. It’s the case in most of the import processes. | - |
 | I click on _"BUTTON"_ until _"CONTENT"_ in _"FIELD"_ | - |
 | ... if a window is open<br>The step described before that is run only if a window has been opened. Otherwise we just skip it. | - |
 | I click on _"BUTTON"_ and close the window if necessary | - |
-| I click "BUTTON" until I see:<br>**Example**: I click "Search" until I see:<br><br>When a process is asynchronous we have repeat an action until a new row appears in a table. You can do that with this step. It will wait until we reach the timeout set at runtime. | - |
+| I click "BUTTON" until I see:<br>**Example**: I click "Search" until I see:<br><br>When a process is asynchronous we have repeat an action until a new row appears in a table. You can do that with this step. It will wait until we reach the timeout set at runtime. | ![image36](https://github.com/hectord/testfield/blob/master/media/image36.png) |
 | I click _"BUTTON"_ until I don’t see:<br><br> | - |
-| I toggle on _"BUTTON"_<br>**Example**: I toggle on "STOCKABLE" | - |
-| I toggle off _"BUTTON"_<br>**Example**: I toggle off "STOCKABLE" | - |
-| I close the window | - |
-| I click _"BUTTON"_ in the side panel<br>**Example**: I click "Auto POs creation" in the side panel<br><br>**:warning:** : You don’t have to open the side panel before clicking. We will open it automatically. | - |
-| I click _"BUTTON"_ in the side panel and open the window<br>**Example**: I click "Source lines" in the side panel and open the window<br><br>**:warning:** : You don’t have to open the side panel before clicking. We will open it automatically.<br>**:warning:** : You must use this step when a window opens after clicking on the side menu (as show here). Otherwise, your next step will be blocked. | - |
+| I toggle on _"BUTTON"_<br>**Example**: I toggle on "STOCKABLE" | ![image17](https://github.com/hectord/testfield/blob/master/media/image17.png) |
+| I toggle off _"BUTTON"_<br>**Example**: I toggle off "STOCKABLE" | ![image18](https://github.com/hectord/testfield/blob/master/media/image18.png) |
+| I close the window | ![image19](https://github.com/hectord/testfield/blob/master/media/image19.png) |
+| I click _"BUTTON"_ in the side panel<br>**Example**: I click "Auto POs creation" in the side panel<br><br>**:warning:** : You don’t have to open the side panel before clicking. We will open it automatically. | ![image20](https://github.com/hectord/testfield/blob/master/media/image20.png) |
+| I click _"BUTTON"_ in the side panel and open the window<br>**Example**: I click "Source lines" in the side panel and open the window<br><br>**:warning:** : You don’t have to open the side panel before clicking. We will open it automatically.<br>**:warning:** : You must use this step when a window opens after clicking on the side menu (as show here). Otherwise, your next step will be blocked. | ![image21](https://github.com/hectord/testfield/blob/master/media/image21.png) ![image22](https://github.com/hectord/testfield/blob/master/media/image22.png) |
 
 ### Checks
 
 | Step                      | Interface                                  |
 | -------------             |:------------------------------------------:|
-| I should see _"CONTENT"_ in _"FIELD"_<br>**Example**: I should see "MSF OCG_HQ" in "Warehouse"<br><br>**:information_source:** : If you don’t want to type the whole text (or you don’t know it), you can use a wild card character: “*”.<br>**Example**: I should see "*OCG*" in “Warehouse” | - |
-| I should see a text status with _"TEXT"_<br>**Example**: I should see a text status with "Purchase order '*' is validated."<br><br>**:information_source:** : If you don't want to type the whole text (or you don’t know it), you can use a wild card character: "*". | - |
-| I should see in the main table the following data:<br><br>**Example**: I should see in the main table the following data: | - |
-| I should see a popup with "TEXT"<br>**Example**: I should see a popup with "Analytic allocation is mandatory for this line: *".<br><br>**:warning:** : If you don’t want to type the whole text, you can use a wild card character: "*". | - |
+| I should see _"CONTENT"_ in _"FIELD"_<br>**Example**: I should see "MSF OCG_HQ" in "Warehouse"<br><br>**:information_source:** : If you don’t want to type the whole text (or you don’t know it), you can use a wild card character: “*”.<br>**Example**: I should see "*OCG*" in “Warehouse” | ![image23](https://github.com/hectord/testfield/blob/master/media/image23.png) |
+| I should see a text status with _"TEXT"_<br>**Example**: I should see a text status with "Purchase order '*' is validated."<br><br>**:information_source:** : If you don't want to type the whole text (or you don’t know it), you can use a wild card character: "*". | ![image24](https://github.com/hectord/testfield/blob/master/media/image24.png) |
+| I should see in the main table the following data:<br><br>**Example**: I should see in the main table the following data: | ![image25](https://github.com/hectord/testfield/blob/master/media/image25.png) |
+| I should see a popup with "TEXT"<br>**Example**: I should see a popup with "Analytic allocation is mandatory for this line: *".<br><br>**:warning:** : If you don’t want to type the whole text, you can use a wild card character: "*". | ![image26](https://github.com/hectord/testfield/blob/master/media/image26.png) |
 
 ### Tables
 
 | Step                      | Interface                                  |
 | -------------             |:------------------------------------------:|
-| I fill _"CONTENT"_ within column _"COLUMN"_<br>**Example**: I fill "MZ190-SUPZZZ" within column "COST CENTER" | |
-| I fill "CONTENT" within column "COLUMN " and open the window<br>**Example**: I fill “batch” within column “BATCH NUMBER” and open the window<br><br>We sometimes want to fill a field with a value that appears in several options (for example a batch name that doesn’t exist). As a result, UniField opens a new window to let us choose the right option. This step gives us the possibility to open this new window and select the right option. | |
-| I tick all the lines<br>**Example**: I tick all the lines | |
-| I validate the line<br>**Example**: I validate the line | |
-| I click "TOOLTIP" on line:<br><br>**Example**: I click “Source Line” on line:<br><br>**:information_source:** : If you want to select a line, you can use “checkbox” in the tooltip field. You may select several lines at the same time.<br>**:information_source:** : If you want to select a line, you can use “option” in the tooltip field. | |
-| I click _"TOOLTIP"_ on line and open the window:<br><br>**:information_source:** : Same step as before except that a window is open after clicking on the tooltip. | |
+| I fill _"CONTENT"_ within column _"COLUMN"_<br>**Example**: I fill "MZ190-SUPZZZ" within column "COST CENTER" | ![image27](https://github.com/hectord/testfield/blob/master/media/image27.png) |
+| I fill "CONTENT" within column "COLUMN " and open the window<br>**Example**: I fill “batch” within column “BATCH NUMBER” and open the window<br><br>We sometimes want to fill a field with a value that appears in several options (for example a batch name that doesn’t exist). As a result, UniField opens a new window to let us choose the right option. This step gives us the possibility to open this new window and select the right option. | ![image39](https://github.com/hectord/testfield/blob/master/media/image39.png) ![image40](https://github.com/hectord/testfield/blob/master/media/image40.png) |
+| I tick all the lines<br>**Example**: I tick all the lines | ![image28](https://github.com/hectord/testfield/blob/master/media/image28.png) |
+| I validate the line<br>**Example**: I validate the line | ![image29](https://github.com/hectord/testfield/blob/master/media/image29.png) |
+| I click "TOOLTIP" on line:<br><br>**Example**: I click “Source Line” on line:<br><br>**:information_source:** : If you want to select a line, you can use “checkbox” in the tooltip field. You may select several lines at the same time.<br>**:information_source:** : If you want to select a line, you can use “option” in the tooltip field. | ![image30](https://github.com/hectord/testfield/blob/master/media/image30.png) |
+| I click _"TOOLTIP"_ on line and open the window:<br><br>**:information_source:** : Same step as before except that a window is open after clicking on the tooltip. | ![image31](https://github.com/hectord/testfield/blob/master/media/image31.png) |
 
 ### Save values
 
