@@ -110,6 +110,7 @@
 | I sleep<br><br>You can use this step to wait for a long period of time. <br>**:information_source:** : It’s useful if you want to check the current state of the interface.|-|
 | I wait<br><br>Wait on the user for key press. |-|
 | I wait _"XXX"_ seconds<br>**Example**: I wait "10" seconds<br><br>Wait on the user for key press. |-|
+| I debug: I drop into pdb, so that you can find out what elements are on the page. | - |
 
 ### Benchmarking
 
