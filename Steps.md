@@ -65,10 +65,10 @@
 | I should not see in the main table the following data:<br><br>**Example**: I should not see in the main table the following data: | [<img src="https://github.com/unifield/testfield/blob/master/media/image25.png" width="500"/>](https://github.com/unifield/testfield/blob/master/media/image25.png) |
 | I should see a popup with "TEXT"<br>**Example**: I should see a popup with "Analytic allocation is mandatory for this line: *".<br><br>**:warning:** : If you don’t want to type the whole text, you can use a wild card character: "*". | [<img src="https://github.com/unifield/testfield/blob/master/media/image26.png" width="500"/>](https://github.com/unifield/testfield/blob/master/media/image26.png) |
 | I should see a window with "TEXT"<br>**Example**: I should see a window with "Line 2, Entry already imported: Entry \*".<br><br>**:warning:** : If you don’t want to type the whole text, you can use a wild card character: "*". | [<img src="https://github.com/Unifield/testfield/blob/master/media/image41.png" width="500"/>](https://github.com/Unifield/testfield/blob/master/media/image41.png) |
-| I shouldn't be able to click _"FIELDNAME"_<br>Ensure that a button is not available or disabled. | - |
-| I shouldn't be able to click _"TOOLTIP"_ on line:<br>Ensure that we cannot click on a tooltip on a specific line. We also check that the line exists. | - |
-| I shouldn't be able to edit _"TEXTFIELD"_<br>Ensure that a field exists and that we cannot edit it (because it is readonly or disabled) | - |
-| I shouldn't be able to edit column _"COLUMN NAME"_<br>Ensure that the row that can be currently edited is readonly for the current column. To pass this step, a line should be editable and the column should be available. | - |
+| I shouldn't be able to click _"FIELDNAME"_<br><br>Ensure that a button is not available or disabled. | - |
+| I shouldn't be able to click _"TOOLTIP"_ on line:<br><br>Ensure that we cannot click on a tooltip on a specific line. We also check that the line exists. | - |
+| I shouldn't be able to edit _"TEXTFIELD"_<br><br>Ensure that a field exists and that we cannot edit it (because it is readonly or disabled) | - |
+| I shouldn't be able to edit column _"COLUMN NAME"_<br><br>Ensure that the row that can be currently edited is readonly for the current column. To pass this step, a line should be editable and the column should be available. | - |
 
 ### File management
 | Step                      | Interface                                  |
