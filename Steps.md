@@ -42,7 +42,7 @@
 | I click on _"BUTTON"_ and close the window<br>**Example**: I click on "Save & Close" and close the window | [<img src="https://github.com/unifield/testfield/blob/master/media/image16.png" width="500"/>](https://github.com/unifield/testfield/blob/master/media/image16.png) |
 | I click on _"BUTTON"_ until not available<br>**Example**: I click on "Update" until not available<br><br>This step is used when you have to wait on a process to complete. It’s the case in most of the import processes. | - |
 | I click on _"BUTTON"_ until _"CONTENT"_ in _"FIELD"_ | - |
-| ... if a window is open<br>The step described before that is run only if a window has been opened. Otherwise we just skip it. | - |
+| ... if a window is open<br><br>The step described before that is run only if a window has been opened. Otherwise we just skip it. | - |
 | I click on _"BUTTON"_ and close the window if necessary | - |
 | I click on _"BUTTON"_ and open the popup<br><br>Click on the given button and open the new popup (a new browser window). The new popup will be the active window from now on (meaning: the next step will be applied to this new window).  | - |
 | I click "BUTTON" until I see:<br>**Example**: I click "Search" until I see:<br><br>When a process is asynchronous we have repeat an action until a new row appears in a table. You can do that with this step. It will wait until we reach the timeout set at runtime. | [<img src="https://github.com/unifield/testfield/blob/master/media/image36.png" width="500"/>](https://github.com/unifield/testfield/blob/master/media/image36.png) |
