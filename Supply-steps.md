@@ -49,7 +49,7 @@
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl68 style='height:15.0pt;border-top:none'>Definice
   &quot;STOCK&quot;</td>
-  <td class=xl66 style='border-top:none;border-left:none'>pouziji MED for
+  <td class=xl66 style='border-top:none;border-left:none'>Use MED for
   medical items a LOG for other items</td>
  </tr>
  <tr height=64 style='mso-height-source:userset;height:48.0pt'>
